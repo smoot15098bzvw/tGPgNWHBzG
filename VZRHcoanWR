@@ -1,0 +1,7 @@
+import random
+
+students = ["Alice", "Bob", "Charlie", "David", "Eve"]
+random.shuffle(students)
+
+for student in students:
+    print(student + " is ready for the test!")
